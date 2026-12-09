@@ -1,20 +1,20 @@
 {
-  "name": "gitmopy",
-  "package": "gitmopy",
-  "version": "1.0.0",
-  "title": "مكتبة gitmopy — مكتبة gitmopy للغة APL للغة APL",
-  "description": "مكتبة gitmopy للغة APL. كلمات عربية للغة APL تلف حزمة gitmopy.",
-  "entry": "gitmopy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gitmopy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gitmopy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gitmopy"
+ "name": "gitmopy",
+ "package": "gitmopy",
+ "version": "1.0.0",
+ "title": "مكتبة gitmopy للغة APL",
+ "description": "مكتبة gitmopy للغة APL. كلمات عربية للغة APL تلف حزمة gitmopy.",
+ "entry": "gitmopy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gitmopy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gitmopy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gitmopy"
 }
